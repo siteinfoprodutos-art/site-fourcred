@@ -13,6 +13,7 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
   const [theme, setTheme] = useState<Theme>(() => {
     if (typeof window !== 'undefined') {
       const savedTheme = (
+        localStorage.getItem('fourassessoria-theme') ||
         localStorage.getItem('fouracessoria-theme') ||
         localStorage.getItem('fourcred-theme')
       ) as Theme;
@@ -31,7 +32,7 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
       root.classList.remove('dark');
       document.body.classList.remove('dark');
     }
-    localStorage.setItem('fouracessoria-theme', theme);
+    localStorage.setItem('fourassessoria-theme', theme);
   }, [theme]);
 
   const toggleTheme = () => {

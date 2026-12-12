@@ -80,7 +80,7 @@ export const Hero: React.FC<HeroProps> = ({ parallaxY = 0 }) => {
             {/* Botões de Ação */}
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2">
               <a
-                href={COMPANY_CONFIG.getWhatsAppLink('Olá! Quero realizar meu sonho com a ajuda da FourAcessoria. Como podemos iniciar?')}
+                href={COMPANY_CONFIG.getWhatsAppLink('Olá! Quero realizar meu sonho com a ajuda da FourAssessoria. Como podemos iniciar?')}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-shimmer w-full sm:w-auto min-h-[50px] inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-xl bg-[#F58220] hover:bg-[#FFA34D] text-white font-extrabold text-base transition-all shadow-xl shadow-[#F58220]/30 active:scale-98"

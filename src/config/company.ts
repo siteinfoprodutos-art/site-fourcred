@@ -1,32 +1,32 @@
 import aboutAdvisoryImage from "../assets/images/about_advisory_1793885652035.jpg";
-import fouracessoriaLogo from "../assets/images/fouracessoria-logo.png";
+import fourAssessoriaLogo from "../assets/images/fourassessoria-logo.png";
 import heroFamilyImage from "../assets/images/hero_family_home_1793885651610.jpg";
 import housingKeysImage from "../assets/images/housing_keys_concept_1793885653104.jpg";
 import portfolioResidentialImage from "../assets/images/portfolio_residential_1793885652256.jpg";
 
 /**
- * CONFIGURAÇÃO CENTRAL FOURCRED
+ * CONFIGURAÇÃO CENTRAL FOURASSESSORIA
  * Contém dados de contato, WhatsApp, unidades, serviços, simulador, formulários e FAQ.
  * Informações com [adicione aqui] foram mantidas conforme instrução.
  */
 export const COMPANY_CONFIG = {
-  name: "FourAcessoria",
-  fullName: "FourAcessoria Serviços Financeiros",
+  name: "FourAssessoria",
+  fullName: "FourAssessoria Serviços Financeiros",
   tagline: "Seu sonho da casa própria começa com a escolha certa.",
   
   // Contato Oficial
   phone: "(11) 99991-0509",
   phoneFormatted: "11999910509",
   whatsappNumber: "5511999910509",
-  email: "contato@fouracessoria.com.br",
-  instagram: "https://www.instagram.com/fouracessoria/",
-  instagramHandle: "@fouracessoria",
+  email: "contato@fourassessoria.com.br",
+  instagram: "https://www.instagram.com/fourassessoria/",
+  instagramHandle: "@fourassessoria",
 
   // Dados legais do correspondente
   legalInfo: {
     cnpj: "[adicione aqui]",
     correspondenteCaixaCode: "[adicione aqui]",
-    legalDisclaimer: "A Fourcred atua como Correspondente Bancário da Caixa Econômica Federal nos termos da Resolução CMN nº 3.954/2011. Todas as operações de crédito habitacional, seguros e consórcios estão sujeitas a análise cadastral e aprovação de crédito pelas instituições financeiras parceiras.",
+    legalDisclaimer: "A FourAssessoria atua como Correspondente Bancário da Caixa Econômica Federal nos termos da Resolução CMN nº 3.954/2011. Todas as operações de crédito habitacional, seguros e consórcios estão sujeitas a análise cadastral e aprovação de crédito pelas instituições financeiras parceiras.",
   },
 
   // Unidades em Franco da Rocha
@@ -107,7 +107,7 @@ export const COMPANY_CONFIG = {
 
   // WhatsApp Helper Function
   getWhatsAppLink: (customMessage?: string) => {
-    const defaultMsg = "Olá! Gostaria de falar com um especialista da FourAcessoria para receber orientação personalizada.";
+    const defaultMsg = "Olá! Gostaria de falar com um especialista da FourAssessoria para receber orientação personalizada.";
     const text = encodeURIComponent(customMessage || defaultMsg);
     return `https://wa.me/5511999910509?text=${text}`;
   },
@@ -121,7 +121,7 @@ export const COMPANY_CONFIG = {
       iconName: "House",
       benefit: "Financiamento Caixa facilitado com uso do FGTS e suporte até as chaves",
       description: "Descubra alternativas de financiamento habitacional para realizar o sonho da casa própria, com orientação especializada durante as etapas do processo.",
-      whatsappMessage: "Olá! Tenho interesse no Crédito Habitacional da FourAcessoria para realizar o sonho do imóvel próprio.",
+      whatsappMessage: "Olá! Tenho interesse no Crédito Habitacional da FourAssessoria para realizar o sonho do imóvel próprio.",
       highlights: [
         "Financiamento de imóveis novos e usados",
         "Acompanhamento em todas as fases da aprovação",
@@ -136,7 +136,7 @@ export const COMPANY_CONFIG = {
       iconName: "ShieldCheck",
       benefit: "Proteja sua família, residência e patrimônio com as melhores seguradoras",
       description: "Proteja seu patrimônio, sua família e seus negócios com soluções em seguros de diferentes modalidades, por meio das principais seguradoras do mercado.",
-      whatsappMessage: "Olá! Gostaria de consultar opções de seguros com os especialistas da FourAcessoria.",
+      whatsappMessage: "Olá! Gostaria de consultar opções de seguros com os especialistas da FourAssessoria.",
       highlights: [
         "Seguro Residencial e Habitacional",
         "Seguro de Vida e Proteção Familiar",
@@ -151,7 +151,7 @@ export const COMPANY_CONFIG = {
       iconName: "Wallet",
       benefit: "Aquisição de bens sem juros bancários e planejamento de lances",
       description: "Conheça alternativas inteligentes para aquisição de bens, com planejamento financeiro e possibilidades adequadas aos seus objetivos.",
-      whatsappMessage: "Olá! Gostaria de saber mais sobre as modalidades de consórcio disponíveis na FourAcessoria.",
+      whatsappMessage: "Olá! Gostaria de saber mais sobre as modalidades de consórcio disponíveis na FourAssessoria.",
       highlights: [
         "Consórcio Imobiliário e de Veículos",
         "Sem juros bancários, apenas taxa de administração",
@@ -166,7 +166,7 @@ export const COMPANY_CONFIG = {
       iconName: "HeartHandshake",
       benefit: "Planos de saúde e odontológicos sob medida para você e sua família",
       description: "Tenha acesso a soluções de benefícios, incluindo planos de saúde e odontológicos, para cuidar de você e de sua família.",
-      whatsappMessage: "Olá! Gostaria de receber informações sobre os planos de saúde e benefícios ofertados pela FourAcessoria.",
+      whatsappMessage: "Olá! Gostaria de receber informações sobre os planos de saúde e benefícios ofertados pela FourAssessoria.",
       highlights: [
         "Planos de Saúde Individuais e Familiares",
         "Planos Odontológicos com ampla rede credenciada",
@@ -260,7 +260,7 @@ export const COMPANY_CONFIG = {
       a: "Para a concessão de crédito habitacional Caixa, é necessário que o CPF dos proponentes esteja sem restrições ativas. Caso existam pendências, nossa equipe pode orientar sobre as melhores formas de regularização para que a análise futura seja viável."
     },
     {
-      q: "Como funcionam os seguros e consórcios na Fourcred?",
+      q: "Como funcionam os seguros e consórcios na FourAssessoria?",
       a: "Além do seguro habitacional obrigatório, oferecemos assessoria em seguros de vida, residenciais e automotivos pelas maiores seguradoras do país, além de consórcios imobiliários e de veículos para quem deseja planejar a compra sem juros bancários."
     }
   ],
@@ -294,7 +294,7 @@ export const COMPANY_CONFIG = {
     {
       year: "2020",
       title: "Fundação em Franco da Rocha",
-      description: "A FourAcessoria nasceu no início de 2020, em Franco da Rocha - SP, durante um período desafiador de pandemia, com o propósito de estabelecer novos padrões no setor de correspondentes bancários."
+      description: "A FourAssessoria nasceu no início de 2020, em Franco da Rocha - SP, durante um período desafiador de pandemia, com o propósito de estabelecer novos padrões no setor de correspondentes bancários."
     },
     {
       year: "2021 - 2022",
@@ -309,7 +309,7 @@ export const COMPANY_CONFIG = {
     {
       year: "Hoje",
       title: "Expansão de Lojas e Presença Regional",
-      description: "Sede Central na Av. Sete de Setembro e loja na Av. Pauliceia, consolidando a FourAcessoria como referência em crédito e seguros da região."
+      description: "Sede Central na Av. Sete de Setembro e loja na Av. Pauliceia, consolidando a FourAssessoria como referência em crédito e seguros da região."
     }
   ],
 
@@ -323,7 +323,7 @@ export const COMPANY_CONFIG = {
     {
       title: "+300 Famílias Atendidas",
       period: "Histórico Portfólio",
-      description: "Centenas de famílias que realizaram o sonho da casa própria com o acompanhamento próximo e especializado da equipe FourAcessoria."
+      description: "Centenas de famílias que realizaram o sonho da casa própria com o acompanhamento próximo e especializado da equipe FourAssessoria."
     },
     {
       title: "Grandes Empreendimentos Habitacionais",
@@ -340,8 +340,8 @@ export const COMPANY_CONFIG = {
   // Founder Info
   founder: {
     name: "Danyel Henrique",
-    role: "CEO & Fundador da FourAcessoria",
-    bio: "Com duas décadas de experiência no mercado financeiro, Danyel Henrique fundou a FourAcessoria com o propósito de oferecer uma experiência diferenciada em serviços financeiros, baseada em conhecimento, agilidade, relacionamento e excelência no atendimento.",
+    role: "CEO & Fundador da FourAssessoria",
+    bio: "Com duas décadas de experiência no mercado financeiro, Danyel Henrique fundou a FourAssessoria com o propósito de oferecer uma experiência diferenciada em serviços financeiros, baseada em conhecimento, agilidade, relacionamento e excelência no atendimento.",
     experience: "20 Anos de Mercado Financeiro"
   },
 
@@ -360,7 +360,7 @@ export const COMPANY_CONFIG = {
       rating: 5
     },
     {
-      quote: "Equipe nota 10, atendimento ágil e tudo transparente do início à assinatura do financiamento. Recomendo a Fourcred para quem quer segurança na Caixa.",
+      quote: "Equipe nota 10, atendimento ágil e tudo transparente do início à assinatura do financiamento. Recomendo a FourAssessoria para quem quer segurança na Caixa.",
       author: "Cliente Atendido em Franco da Rocha",
       highlight: "Transparência do início ao fim",
       rating: 5
@@ -368,7 +368,7 @@ export const COMPANY_CONFIG = {
   ],
 
   images: {
-    logo: fouracessoriaLogo,
+    logo: fourAssessoriaLogo,
     heroFamily: heroFamilyImage,
     aboutAdvisory: aboutAdvisoryImage,
     portfolioResidential: portfolioResidentialImage,

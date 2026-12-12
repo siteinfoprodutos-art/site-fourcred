@@ -37,7 +37,7 @@ export const LoanSimulator: React.FC = () => {
     }
   };
 
-  const whatsappMessage = `Olá! Fiz uma simulação no site da Fourcred com os dados:\n• Valor do imóvel: ${formatBRL(propertyValue)}\n• Entrada: ${formatBRL(downPayment)}\n• Prazo: ${months} meses (${(months / 12).toFixed(0)} anos)\n• Parcela inicial estimada: ~${formatBRL(estimatedInstallment)}\nGostaria de avaliar minhas condições oficiais junto à Caixa.`;
+  const whatsappMessage = `Olá! Fiz uma simulação no site da FourAssessoria com os dados:\n• Valor do imóvel: ${formatBRL(propertyValue)}\n• Entrada: ${formatBRL(downPayment)}\n• Prazo: ${months} meses (${(months / 12).toFixed(0)} anos)\n• Parcela inicial estimada: ~${formatBRL(estimatedInstallment)}\nGostaria de avaliar minhas condições oficiais junto à Caixa.`;
 
   return (
     <section id="simulador" className="py-20 bg-white dark:bg-[#030F1E] transition-colors duration-300">

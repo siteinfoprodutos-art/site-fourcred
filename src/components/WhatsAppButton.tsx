@@ -8,7 +8,7 @@ export const WhatsAppButton: React.FC = () => {
 
   return (
     <a
-      href={COMPANY_CONFIG.getWhatsAppLink('Olá! Gostaria de falar com um atendente da FourAcessoria.')}
+      href={COMPANY_CONFIG.getWhatsAppLink('Olá! Gostaria de falar com um atendente da FourAssessoria.')}
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Falar no WhatsApp"

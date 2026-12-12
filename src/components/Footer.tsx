@@ -16,7 +16,7 @@ export const Footer: React.FC = () => {
             <div className="w-60 max-w-full">
               <img
                 src={COMPANY_CONFIG.images.logo}
-                alt="FourAcessoria Bancária"
+                alt="FourAssessoria"
                 className="block h-auto w-full object-contain"
               />
             </div>
@@ -119,7 +119,7 @@ export const Footer: React.FC = () => {
 
         {/* Bottom Legal Rights Bar */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400 text-center sm:text-left">
-          <p>© {new Date().getFullYear()} FourAcessoria Serviços Financeiros. Todos os direitos reservados.</p>
+          <p>© {new Date().getFullYear()} FourAssessoria Serviços Financeiros. Todos os direitos reservados.</p>
           <div className="flex items-center justify-center gap-3 text-[11px]">
             <span>Franco da Rocha - SP</span>
             <span>·</span>

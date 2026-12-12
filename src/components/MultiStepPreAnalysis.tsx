@@ -51,7 +51,7 @@ export const MultiStepPreAnalysis: React.FC = () => {
       return;
     }
 
-    const payload = `*Nova Solicitação de Pré-Análise Fourcred*\n\n• *Interesse:* ${service}\n• *Renda Familiar:* ${income}\n• *Uso do FGTS:* ${hasFgts}\n• *Nome:* ${name}\n• *WhatsApp:* ${phone}\n\nGostaria de receber a orientação preliminar para o meu perfil.`;
+    const payload = `*Nova Solicitação de Pré-Análise FourAssessoria*\n\n• *Interesse:* ${service}\n• *Renda Familiar:* ${income}\n• *Uso do FGTS:* ${hasFgts}\n• *Nome:* ${name}\n• *WhatsApp:* ${phone}\n\nGostaria de receber a orientação preliminar para o meu perfil.`;
     const url = COMPANY_CONFIG.getWhatsAppLink(payload);
     window.open(url, '_blank');
   };

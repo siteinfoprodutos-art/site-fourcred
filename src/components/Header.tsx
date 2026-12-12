@@ -51,10 +51,10 @@ export const Header: React.FC<HeaderProps> = ({ activeSection = 'inicio', isHead
             href="#inicio"
             className="flex items-center gap-2 group min-h-[44px] focus:outline-none focus:ring-2 focus:ring-[#F58220] rounded-md shrink-0"
           >
-            <div className="w-[132px] shrink-0 sm:w-[168px]">
+            <div className="w-[148px] shrink-0 sm:w-[184px]">
               <img
                 src={COMPANY_CONFIG.images.logo}
-                alt="FourAcessoria Bancária"
+                alt="FourAssessoria"
                 className="block h-auto w-full object-contain"
               />
             </div>
@@ -89,7 +89,7 @@ export const Header: React.FC<HeaderProps> = ({ activeSection = 'inicio', isHead
 
             {/* Direct WhatsApp Action with Magnetic and Shimmer */}
             <a
-              href={COMPANY_CONFIG.getWhatsAppLink('Olá! Gostaria de falar com um especialista da FourAcessoria.')}
+              href={COMPANY_CONFIG.getWhatsAppLink('Olá! Gostaria de falar com um especialista da FourAssessoria.')}
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Falar no WhatsApp"
@@ -142,7 +142,7 @@ export const Header: React.FC<HeaderProps> = ({ activeSection = 'inicio', isHead
 
             <div className="pt-3 border-t border-white/10 space-y-2">
               <a
-                href={COMPANY_CONFIG.getWhatsAppLink('Olá! Gostaria de um atendimento especializado na FourAcessoria.')}
+                href={COMPANY_CONFIG.getWhatsAppLink('Olá! Gostaria de um atendimento especializado na FourAssessoria.')}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => setIsMobileMenuOpen(false)}

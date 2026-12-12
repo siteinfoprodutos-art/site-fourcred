@@ -20,7 +20,7 @@ export const DocumentChecklist: React.FC = () => {
 
   const getMissingMessage = () => {
     const missing = list.filter((item) => !checkedItems[item.id]).map(i => i.label);
-    const text = `Olá! Estive conferindo o checklist de documentos no site da Fourcred (${tab === 'buyer' ? 'Comprador' : 'Vendedor'}). Já reuni ${readyCount} de ${total} documentos e gostaria de tirar dúvidas sobre o restante para dar entrada.`;
+    const text = `Olá! Estive conferindo o checklist de documentos no site da FourAssessoria (${tab === 'buyer' ? 'Comprador' : 'Vendedor'}). Já reuni ${readyCount} de ${total} documentos e gostaria de tirar dúvidas sobre o restante para dar entrada.`;
     return text;
   };
 

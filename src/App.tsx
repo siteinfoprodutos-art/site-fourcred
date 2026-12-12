@@ -139,14 +139,12 @@ export default function App() {
             <div id="trust-section" data-section-reveal className="section-reveal">
               <TrustBar isVisible={trustBarVisible} />
             </div>
-
-        {/* 4. Sobre a FourAcessoria */}
-        <About />
+          </div>
 
           {/* Divisória Curva para a seção Sobre */}
           <CurvedDivider fillColor="fill-white dark:fill-[#030F1E]" />
 
-          {/* Sobre a Fourcred */}
+          {/* 4. Sobre a FourAssessoria */}
           <div data-section-reveal className="section-reveal">
             <About />
           </div>
@@ -185,7 +183,7 @@ export default function App() {
             <Portfolio />
           </div>
 
-          {/* Diferenciais Fourcred */}
+          {/* Diferenciais FourAssessoria */}
           <div data-section-reveal className="section-reveal">
             <Differentials />
           </div>

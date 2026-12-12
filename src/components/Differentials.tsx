@@ -50,7 +50,7 @@ export const Differentials: React.FC = () => {
           </div>
 
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white font-display text-balance">
-            Por que escolher a FourAcessoria?
+            Por que escolher a FourAssessoria?
           </h2>
 
           <p className="text-sm sm:text-base text-slate-300 leading-relaxed max-w-2xl mx-auto font-medium">

@@ -47,7 +47,7 @@ export const Portfolio: React.FC = () => {
               <p className="text-xs font-bold text-[#073B78] dark:text-[#1769AA] uppercase tracking-wider mt-0.5">Famílias Atendidas</p>
             </div>
             <p className="text-xs text-slate-500 dark:text-slate-400 mt-4 border-t border-slate-100 dark:border-slate-800 pt-3">
-              Sonho do imóvel próprio realizado com assessoria da Fourcred.
+              Sonho do imóvel próprio realizado com assessoria da FourAssessoria.
             </p>
           </div>
 
@@ -105,7 +105,7 @@ export const Portfolio: React.FC = () => {
 
         {/* Historical Disclaimer Note */}
         <div className="mt-8 p-4 rounded-xl bg-slate-200/50 dark:bg-slate-800/50 text-center text-xs text-slate-500 dark:text-slate-400 font-medium">
-          * Informações e indicadores históricos extraídos das publicações e portfólio oficial da FourAcessoria.
+          * Informações e indicadores históricos extraídos das publicações e portfólio oficial da FourAssessoria.
         </div>
 
       </div>

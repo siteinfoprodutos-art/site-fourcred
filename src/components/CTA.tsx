@@ -22,12 +22,12 @@ export const CTA: React.FC = () => {
         </h2>
 
         <p className="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed font-medium">
-          Conte com a FourAcessoria para encontrar soluções que aproximam você das suas conquistas.
+          Conte com a FourAssessoria para encontrar soluções que aproximam você das suas conquistas.
         </p>
 
         <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
           <a
-            href={COMPANY_CONFIG.getWhatsAppLink('Olá! Gostaria de falar agora com a equipe da FourAcessoria.')}
+            href={COMPANY_CONFIG.getWhatsAppLink('Olá! Gostaria de falar agora com a equipe da FourAssessoria.')}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-3 px-8 py-4 rounded-xl bg-[#F58220] hover:bg-[#FFA34D] text-white font-extrabold text-base transition-all shadow-xl shadow-[#F58220]/20 hover:scale-102 active:scale-98"
