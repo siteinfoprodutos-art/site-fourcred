@@ -13,7 +13,7 @@ export const About: React.FC = () => {
             <div className="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-[#07192E]">
               <img
                 src={COMPANY_CONFIG.images.aboutAdvisory}
-                alt="Atendimento financeiro especializado Fourcred"
+                alt="Atendimento financeiro especializado FourAcessoria"
                 className="w-full h-[400px] object-cover"
                 referrerPolicy="no-referrer"
               />
@@ -34,7 +34,7 @@ export const About: React.FC = () => {
           {/* Text Content Side */}
           <div className="lg:col-span-7 space-y-6">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-md bg-[#073B78]/10 dark:bg-[#1769AA]/20 text-[#073B78] dark:text-slate-200 text-xs font-bold uppercase tracking-wider">
-              <span>Sobre a Fourcred</span>
+              <span>Sobre a FourAcessoria</span>
             </div>
 
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#062B55] dark:text-white leading-tight font-display text-balance">
@@ -43,7 +43,7 @@ export const About: React.FC = () => {
 
             <div className="space-y-4 text-base text-[#344054] dark:text-slate-300 leading-relaxed">
               <p>
-                Como correspondente bancário da Caixa Econômica Federal, a Fourcred oferece soluções personalizadas em serviços bancários, buscando proporcionar condições competitivas e alternativas adequadas às necessidades de seus clientes.
+                Como correspondente bancário da Caixa Econômica Federal, a FourAcessoria oferece soluções personalizadas em serviços bancários, buscando proporcionar condições competitivas e alternativas adequadas às necessidades de seus clientes.
               </p>
               <p>
                 Além do crédito habitacional, ampliamos nossa atuação com soluções em seguros, consórcios e benefícios, contribuindo para o bem-estar financeiro e a tranquilidade das pessoas.

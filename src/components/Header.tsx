@@ -40,11 +40,11 @@ export const Header: React.FC = () => {
             href="#inicio"
             className="flex items-center gap-2 group min-h-[44px] focus:outline-none focus:ring-2 focus:ring-[#F58220] rounded-md"
           >
-            <div className="relative h-[37px] w-32 shrink-0 overflow-hidden sm:h-[46px] sm:w-40">
+            <div className="w-[132px] shrink-0 sm:w-[168px]">
               <img
                 src={COMPANY_CONFIG.images.logo}
-                alt="Fourcred"
-                className="absolute left-[-9px] top-[-55px] w-[146px] max-w-none sm:left-[-11px] sm:top-[-68px] sm:w-[183px]"
+                alt="FourAcessoria Bancária"
+                className="block h-auto w-full object-contain"
               />
             </div>
             <span className="hidden sm:inline-block text-[10px] sm:text-[11px] font-semibold uppercase tracking-widest text-white/70 pl-2 border-l border-white/30">
@@ -72,7 +72,7 @@ export const Header: React.FC = () => {
 
             {/* Direct Mobile Call / WhatsApp Button */}
             <a
-              href={COMPANY_CONFIG.getWhatsAppLink('Olá! Gostaria de falar com um especialista da Fourcred.')}
+              href={COMPANY_CONFIG.getWhatsAppLink('Olá! Gostaria de falar com um especialista da FourAcessoria.')}
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Falar no WhatsApp"
@@ -119,7 +119,7 @@ export const Header: React.FC = () => {
 
             <div className="pt-3 border-t border-white/10 space-y-2">
               <a
-                href={COMPANY_CONFIG.getWhatsAppLink('Olá! Gostaria de um atendimento especializado na Fourcred.')}
+                href={COMPANY_CONFIG.getWhatsAppLink('Olá! Gostaria de um atendimento especializado na FourAcessoria.')}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => setIsMobileMenuOpen(false)}

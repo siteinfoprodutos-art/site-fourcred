@@ -72,7 +72,7 @@ export const Contact: React.FC = () => {
           <div className="lg:col-span-5 space-y-6 bg-[#F3F6FA] dark:bg-[#07192E] p-6 sm:p-8 rounded-2xl border border-slate-200 dark:border-slate-800">
             <div>
               <h3 className="text-lg sm:text-xl font-bold text-[#062B55] dark:text-white font-display mb-1.5">
-                Canais Oficiais Fourcred
+                Canais Oficiais FourAcessoria
               </h3>
               <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed font-medium">
                 Utilize os telefones e endereços das nossas unidades em Franco da Rocha.

@@ -128,7 +128,7 @@ export const Portfolio: React.FC = () => {
 
         {/* Historical Disclaimer Note */}
         <div className="mt-8 p-4 rounded-xl bg-slate-200/50 dark:bg-slate-800/50 text-center text-xs text-slate-500 dark:text-slate-400 font-medium">
-          * Informações e indicadores históricos extraídos das publicações e portfólio oficial da Fourcred.
+          * Informações e indicadores históricos extraídos das publicações e portfólio oficial da FourAcessoria.
         </div>
 
       </div>

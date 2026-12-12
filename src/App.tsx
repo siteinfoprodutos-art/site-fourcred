@@ -31,7 +31,7 @@ export default function App() {
         {/* 3. Faixa de Credibilidade */}
         <TrustBar />
 
-        {/* 4. Sobre a Fourcred */}
+        {/* 4. Sobre a FourAcessoria */}
         <About />
 
         {/* 5. Nossa História */}

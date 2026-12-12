@@ -12,7 +12,10 @@ const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
 export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [theme, setTheme] = useState<Theme>(() => {
     if (typeof window !== 'undefined') {
-      const savedTheme = localStorage.getItem('fourcred-theme') as Theme;
+      const savedTheme = (
+        localStorage.getItem('fouracessoria-theme') ||
+        localStorage.getItem('fourcred-theme')
+      ) as Theme;
       if (savedTheme) return savedTheme;
       if (window.matchMedia('(prefers-color-scheme: dark)').matches) return 'dark';
     }
@@ -28,7 +31,7 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
       root.classList.remove('dark');
       document.body.classList.remove('dark');
     }
-    localStorage.setItem('fourcred-theme', theme);
+    localStorage.setItem('fouracessoria-theme', theme);
   }, [theme]);
 
   const toggleTheme = () => {

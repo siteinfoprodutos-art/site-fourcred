@@ -5,7 +5,7 @@ import { COMPANY_CONFIG } from '../config/company';
 export const WhatsAppButton: React.FC = () => {
   return (
     <a
-      href={COMPANY_CONFIG.getWhatsAppLink('Olá! Gostaria de falar com um atendente da Fourcred.')}
+      href={COMPANY_CONFIG.getWhatsAppLink('Olá! Gostaria de falar com um atendente da FourAcessoria.')}
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Falar no WhatsApp"

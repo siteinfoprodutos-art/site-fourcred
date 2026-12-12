@@ -43,7 +43,7 @@ export const Hero: React.FC = () => {
             {/* CTAs */}
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
               <a
-                href={COMPANY_CONFIG.getWhatsAppLink('Olá! Quero realizar meu sonho com a ajuda da Fourcred. Como podemos iniciar?')}
+                href={COMPANY_CONFIG.getWhatsAppLink('Olá! Quero realizar meu sonho com a ajuda da FourAcessoria. Como podemos iniciar?')}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2 px-7 py-3.5 sm:py-4 rounded-xl bg-[#F58220] hover:bg-[#FFA34D] text-white font-extrabold text-sm sm:text-base transition-all shadow-lg shadow-[#F58220]/25 active:scale-98"

@@ -1,21 +1,21 @@
 import aboutAdvisoryImage from "../assets/images/about_advisory_1793885652035.jpg";
-import fourcredLogo from "../assets/images/fourcred-logo.png";
+import fouracessoriaLogo from "../assets/images/fouracessoria-logo.png";
 import heroFamilyImage from "../assets/images/hero_family_home_1793885651610.jpg";
 import housingKeysImage from "../assets/images/housing_keys_concept_1793885653104.jpg";
 import portfolioResidentialImage from "../assets/images/portfolio_residential_1793885652256.jpg";
 
 export const COMPANY_CONFIG = {
-  name: "FOURCRED",
-  fullName: "Fourcred Serviços Financeiros",
+  name: "FourAcessoria",
+  fullName: "FourAcessoria Serviços Financeiros",
   tagline: "Seu sonho da casa própria começa com a escolha certa.",
   
   // Official Contact Data (Updated with user values)
   phone: "(11) 99991-0509",
   phoneFormatted: "11999910509",
   whatsappNumber: "5511999910509",
-  email: "contato@fourcred.com.br",
-  instagram: "https://www.instagram.com/fourcred/",
-  instagramHandle: "@fourcred",
+  email: "contato@fouracessoria.com.br",
+  instagram: "https://www.instagram.com/fouracessoria/",
+  instagramHandle: "@fouracessoria",
 
   // Multiple Locations: Sede Central & Loja
   locations: [
@@ -70,7 +70,7 @@ export const COMPANY_CONFIG = {
 
   // WhatsApp Helper Function
   getWhatsAppLink: (customMessage?: string) => {
-    const defaultMsg = "Olá! Gostaria de falar com um especialista da Fourcred para receber orientação personalizada.";
+    const defaultMsg = "Olá! Gostaria de falar com um especialista da FourAcessoria para receber orientação personalizada.";
     const text = encodeURIComponent(customMessage || defaultMsg);
     return `https://wa.me/5511999910509?text=${text}`;
   },
@@ -83,7 +83,7 @@ export const COMPANY_CONFIG = {
       shortTitle: "Conquiste seu imóvel",
       iconName: "House",
       description: "Descubra alternativas de financiamento habitacional para realizar o sonho da casa própria, com orientação especializada durante as etapas do processo.",
-      whatsappMessage: "Olá! Tenho interesse no Crédito Habitacional da Fourcred para realizar o sonho do imóvel próprio.",
+      whatsappMessage: "Olá! Tenho interesse no Crédito Habitacional da FourAcessoria para realizar o sonho do imóvel próprio.",
       highlights: [
         "Financiamento de imóveis novos e usados",
         "Acompanhamento em todas as fases da aprovação",
@@ -97,7 +97,7 @@ export const COMPANY_CONFIG = {
       shortTitle: "Proteção para o que importa",
       iconName: "ShieldCheck",
       description: "Proteja seu patrimônio, sua família e seus negócios com soluções em seguros de diferentes modalidades, por meio das principais seguradoras do mercado.",
-      whatsappMessage: "Olá! Gostaria de consultar opções de seguros com os especialistas da Fourcred.",
+      whatsappMessage: "Olá! Gostaria de consultar opções de seguros com os especialistas da FourAcessoria.",
       highlights: [
         "Seguro Residencial e Habitacional",
         "Seguro de Vida e Proteção Familiar",
@@ -111,7 +111,7 @@ export const COMPANY_CONFIG = {
       shortTitle: "Planeje suas conquistas",
       iconName: "Wallet",
       description: "Conheça alternativas inteligentes para aquisição de bens, com planejamento financeiro e possibilidades adequadas aos seus objetivos.",
-      whatsappMessage: "Olá! Gostaria de saber mais sobre as modalidades de consórcio disponíveis na Fourcred.",
+      whatsappMessage: "Olá! Gostaria de saber mais sobre as modalidades de consórcio disponíveis na FourAcessoria.",
       highlights: [
         "Consórcio Imobiliário e de Veículos",
         "Sem juros bancários, apenas taxa de administração",
@@ -125,7 +125,7 @@ export const COMPANY_CONFIG = {
       shortTitle: "Cuidado e qualidade de vida",
       iconName: "HeartHandshake",
       description: "Tenha acesso a soluções de benefícios, incluindo planos de saúde e odontológicos, para cuidar de você e de sua família.",
-      whatsappMessage: "Olá! Gostaria de receber informações sobre os planos de saúde e benefícios ofertados pela Fourcred.",
+      whatsappMessage: "Olá! Gostaria de receber informações sobre os planos de saúde e benefícios ofertados pela FourAcessoria.",
       highlights: [
         "Planos de Saúde Individuais e Familiares",
         "Planos Odontológicos com ampla rede credenciada",
@@ -140,7 +140,7 @@ export const COMPANY_CONFIG = {
     {
       year: "2020",
       title: "Fundação em Franco da Rocha",
-      description: "A Fourcred nasceu no início de 2020, em Franco da Rocha - SP, durante um período desafiador de pandemia, com o propósito de estabelecer novos padrões no setor de correspondentes bancários."
+      description: "A FourAcessoria nasceu no início de 2020, em Franco da Rocha - SP, durante um período desafiador de pandemia, com o propósito de estabelecer novos padrões no setor de correspondentes bancários."
     },
     {
       year: "2021 - 2022",
@@ -155,7 +155,7 @@ export const COMPANY_CONFIG = {
     {
       year: "Hoje",
       title: "Expansão de Lojas e Presença Regional",
-      description: "Sede Central na Av. Sete de Setembro e loja na Av. Pauliceia, consolidando a Fourcred como referência em crédito e seguros da região."
+      description: "Sede Central na Av. Sete de Setembro e loja na Av. Pauliceia, consolidando a FourAcessoria como referência em crédito e seguros da região."
     }
   ],
 
@@ -169,7 +169,7 @@ export const COMPANY_CONFIG = {
     {
       title: "+300 Famílias Atendidas",
       period: "Histórico Portfólio",
-      description: "Centenas de famílias que realizaram o sonho da casa própria com o acompanhamento próximo e especializado da equipe Fourcred."
+      description: "Centenas de famílias que realizaram o sonho da casa própria com o acompanhamento próximo e especializado da equipe FourAcessoria."
     },
     {
       title: "Grandes Empreendimentos Habitacionais",
@@ -186,8 +186,8 @@ export const COMPANY_CONFIG = {
   // Founder Info
   founder: {
     name: "Danyel Henrique",
-    role: "CEO & Fundador da Fourcred",
-    bio: "Com duas décadas de experiência no mercado financeiro, Danyel Henrique fundou a Fourcred com o propósito de oferecer uma experiência diferenciada em serviços financeiros, baseada em conhecimento, agilidade, relacionamento e excelência no atendimento.",
+    role: "CEO & Fundador da FourAcessoria",
+    bio: "Com duas décadas de experiência no mercado financeiro, Danyel Henrique fundou a FourAcessoria com o propósito de oferecer uma experiência diferenciada em serviços financeiros, baseada em conhecimento, agilidade, relacionamento e excelência no atendimento.",
     experience: "20 Anos de Mercado Financeiro"
   },
 
@@ -209,7 +209,7 @@ export const COMPANY_CONFIG = {
 
   // Image Paths
   images: {
-    logo: fourcredLogo,
+    logo: fouracessoriaLogo,
     heroFamily: heroFamilyImage,
     aboutAdvisory: aboutAdvisoryImage,
     portfolioResidential: portfolioResidentialImage,
